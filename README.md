@@ -10,7 +10,7 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  Hi, I'm <strong>Adarsh Kumar</strong>, a <strong>Management Engineering student at the University of Waterloo</strong> and an <strong>Incoming Software Engineering Intern at Ford Motor Company</strong>.
+  Hi, I'm <strong>Adarsh Kumar</strong>, a <strong>Management Engineering student at the University of Waterloo</strong> and a <strong> Software Engineering Intern at Ford Motor Company</strong>.
 </p>
 
 <p align="center">
