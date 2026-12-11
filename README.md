@@ -45,7 +45,7 @@
 <h2 align="center">🚀 Experience</h2>
 
 <p align="center">
-  🚙 <strong>Incoming Software Engineering Intern</strong> @ Ford Motor Company<br>
+  🚙 <strong>Software Engineering Intern</strong> @ Ford Motor Company<br>
   🏎️ <strong>Software Engineer</strong> @ UW Formula Electric<br>
   ☁️ <strong>Former Data Engineering Intern</strong> @ Canso Investment Counsel<br>
   💻 <strong>Former Software Engineering Intern</strong> @ CareMetric Solutions<br>
